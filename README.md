@@ -79,5 +79,4 @@ Coroutines are used to:
 4. Run on emulator or physical device
 
 
-[Your Name]
 
