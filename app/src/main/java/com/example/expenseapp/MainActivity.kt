@@ -39,7 +39,7 @@ fun ExpenseApp(viewModel: ExpenseViewModel) {
             .padding(16.dp)
     ) {
 
-        // 🔹 App Title
+        //  App Title
         Text(
             text = "Expense Tracker",
             style = MaterialTheme.typography.headlineMedium
@@ -47,7 +47,7 @@ fun ExpenseApp(viewModel: ExpenseViewModel) {
 
         Spacer(modifier = Modifier.height(16.dp))
 
-        // 🔹 Input Fields
+        //  Input Fields
         OutlinedTextField(
             value = title,
             onValueChange = { title = it },
@@ -85,7 +85,7 @@ fun ExpenseApp(viewModel: ExpenseViewModel) {
 
         Spacer(modifier = Modifier.height(8.dp))
 
-        // 🔹 Expense List (takes remaining space)
+        //  Expense List 
         LazyColumn(
             modifier = Modifier.weight(1f)
         ) {
